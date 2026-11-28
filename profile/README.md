@@ -1,17 +1,6 @@
 <img src="https://raw.githubusercontent.com/havaianasdestruido/.github/refs/heads/main/badges.png" width="250" align="right">
 
 <p align="center">
-  <img width="355" src="https://github-stats-extended.vercel.app/api/top-langs/?username=havaianasdestruido&theme=tokyonight&layout=compact&custom_title=TechStack"/>
-</p>
-
-<p align="center">
-  <img src="https://user-badge.committers.top/worldwide/havaianasdestruido.svg">
-  <img src="https://user-badge.committers.top/brazil/havaianasdestruido.svg">
-  <img src="https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/badges/StandWithUkraine.svg">
-  <img src="https://badge.techforpalestine.org/default">
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/github/followers/havaianasdestruido?style=for-the-badge&logo=github&label=Followers">
   <img src="https://img.shields.io/github/stars/havaianasdestruido?style=for-the-badge&logo=github&label=Stars">
   <img src="https://img.shields.io/github/repo-size/havaianasdestruido/.github?style=for-the-badge&logo=github&label=Profile%20Repo">
