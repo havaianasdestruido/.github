@@ -1,3 +1,12 @@
+**Contact me:**
+
+- **General**: havaianasdestruido@gmail.com
+- - _stuff related to my github stuff: havaianasdestruido+gh@gmail.com_
+- - _stuff related to my music stuff: havaianasdestruido+ddd@gmail.com_ <!-- https://en.wikipedia.org/wiki/SPARS_code -->
+- **DMCA/Copyright** notices: havaianasdestruido+dmca@gmail.com
+- **Hiring**: havaianasdestruido+biz@gmail.com
+- **_Intergalactical emergency_** (**only orange/red alerts**): havaianasdestruido+et@gmail.com <!-- jokes aside, use this one only for shitposting stuff -->
+
 <img src="https://raw.githubusercontent.com/havaianasdestruido/.github/refs/heads/main/badges.png" width="250" align="right">
 
 <p align="center">
